@@ -1,4 +1,33 @@
-## Hi there 👋
+### Hi, I'm Cam Lai Ngo 👋 (you can call me Cami)
+
+After 14 years in the automotive industry — as a software engineer at Bosch,
+building and testing model-based software for engine control units — I'm moving
+into data engineering.
+
+🌱 Right now I'm focused on the modern, AI side of data engineering: building data
+pipelines and learning things like RAG and local AI/LLM pipelines. What I carry
+over from those 14 years is a habit of testing carefully and keeping data
+reliable and traceable.
+
+**I work with:** Azure Databricks, PySpark, Spark SQL, Delta Lake, Python, SQL,
+Docker, CI/CD.
+
+**Background:** Data Engineering bootcamp (neuefische, 2026) · Data Scientist
+training at Bosch (2022–2023) · Dipl.-Ing. Information Technology ·
+B.Eng. Electronics Engineering (Kyoto University, Japan)
+
+---
+
+**My capstone — CoolSite:** a data pipeline on Azure Databricks.
+Hourly climate data goes through a bronze/silver/gold (medallion) architecture on
+Delta Lake, with data-quality checks and a quarantine for bad records, incremental
+loading with Delta MERGE, automated tests, CI, and a dashboard.
+→ github.com/ncg2si/coolsite
+
+---
+
+📫 [LinkedIn](https://www.linkedin.com/in/cam-lai-ngo)
+
 
 <!--
 **ncg2si/ncg2si** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
