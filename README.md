@@ -22,7 +22,7 @@ B.Eng. Electronics Engineering (Kyoto University, Japan)
 Hourly climate data goes through a bronze/silver/gold (medallion) architecture on
 Delta Lake, with data-quality checks and a quarantine for bad records, incremental
 loading with Delta MERGE, automated tests, CI, and a dashboard.
-→ github.com/ncg2si/coolsite
+→ [coolsite](https://github.com/ncg2si/coolsite)
 
 ---
 
