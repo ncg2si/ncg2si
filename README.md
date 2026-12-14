@@ -5,7 +5,7 @@ building and testing model-based software for engine control units, I'm moving
 into data engineering.
 
 🌱 Right now I'm focused on the modern, AI side of data engineering: building data
-pipelines and learning things like RAG and local AI/LLM pipelines. What I carry
+pipelines that analytics and AI can rely on. What I carry
 over from those 14 years is a habit of testing carefully and keeping data
 reliable and traceable.
 
@@ -19,10 +19,12 @@ B.Eng. Electrical and Electronic Engineering (Kyoto University, Japan)
 
 ---
 
-**My capstone, CoolSite:** a data pipeline on Azure Databricks.
-Hourly climate data goes through a bronze/silver/gold (medallion) architecture on
-Delta Lake, with data-quality checks and a quarantine for bad records, incremental
-loading with Delta MERGE, automated tests (pytest and dbt), CI, and a dashboard.
+**My capstone, CoolSite:** which European cities let a data centre cool
+for free, and where does the rest cost water or electricity?
+A pipeline on Azure Databricks turns 13 million validated hours of climate
+data (1961–today) into that answer: medallion architecture on Delta Lake,
+data contract with a quarantine for bad records, incremental loading with
+Delta MERGE, automated tests (pytest and dbt), CI, and a dashboard.
 → [coolsite](https://github.com/ncg2si/coolsite)
 
 ---
